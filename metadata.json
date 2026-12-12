@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Steel Front",
+  "description": "Simulador táctico de combate blindado en 3D ambientado en Normandía con vista de cúpula, infantería y mapa de mando.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
